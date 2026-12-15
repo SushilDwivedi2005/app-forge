@@ -1,0 +1,9 @@
+Project Name: Employee Management System
+
+Requirements:
+1. Admin can add employees.
+2. Admin can update employee details.
+3. Employees can log in.
+4. Employees can view their profiles.
+5. Use Java Spring Boot for backend.
+6. Use MySQL as database.

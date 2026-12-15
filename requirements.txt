@@ -1,0 +1,6 @@
+google-genai
+langgraph
+pymupdf
+python-docx
+python-dotenv
+pydantic
